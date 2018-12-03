@@ -22,16 +22,20 @@ Welcome to the CRUD MEAN Recipe App wiki!
 - All services are inside `services` folder (~5).
 - All models are in `model` folder (~5)
 
-With angular app you can:
+With the angular app you can:
 - create new user,
-- create new recipe ( as loged user and as anonymous),
-- create comment on any recipe (must be logged in)
+- create new recipe ( as logged user and as anonymous),
+- create a comment on any recipe (must be logged in)
 - read user (login)
 - read recipes (all & users)
-- read comments (apears under recipe)
+- read comments (appears under recipe)
 - Update comment (must be logged in)
-- delete recipes ( must be loged in)
+- delete recipes ( must be logged in)
 
 
 
-- 
+## Some screenshots
+[pic 1](https://galwaymayoinstitute-my.sharepoint.com/:i:/r/personal/g00339629_gmit_ie/Documents/meanApp/Screenshot%20from%202018-12-03%2001-19-05.png?csf=1&e=fvpMFM)
+[pic 2](https://galwaymayoinstitute-my.sharepoint.com/:i:/r/personal/g00339629_gmit_ie/Documents/meanApp/Screenshot%20from%202018-12-03%2001-21-07.png?csf=1&e=hX4LxY)
+![pic 3](https://galwaymayoinstitute-my.sharepoint.com/:i:/r/personal/g00339629_gmit_ie/Documents/meanApp/Screenshot%20from%202018-12-03%2001-23-00.png?csf=1&e=fX3TT5)
+
