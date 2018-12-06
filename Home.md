@@ -39,3 +39,4 @@ With the angular app you can:
 [pic 2](https://galwaymayoinstitute-my.sharepoint.com/:i:/r/personal/g00339629_gmit_ie/Documents/meanApp/Screenshot%20from%202018-12-03%2001-21-07.png?csf=1&e=hX4LxY)
 ![pic 3](https://galwaymayoinstitute-my.sharepoint.com/:i:/r/personal/g00339629_gmit_ie/Documents/meanApp/Screenshot%20from%202018-12-03%2001-23-00.png?csf=1&e=fX3TT5)
 
+
